@@ -6,9 +6,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Vivek Kumbhar | .NET Developer</title>
+    <meta name="theme-color" content="#07111f">
+    <meta name="description" content="Vivek Kumbhar is a .NET Developer building web applications with C#, ASP.NET Core, Web API and SQL Server.">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261231-professional">
+    <title>Vivek Kumbhar | .NET Developer</title>
 </head>
 
 <body>
@@ -17,10 +19,9 @@
     <header>
         <nav class="navbar">
 
-            <div class="logo">
-                <h2>Vivek Kumbhar</h2>
-                <p>.NET Developer</p>
-            </div>
+            <a class="logo" href="#home" aria-label="Vivek Kumbhar, home">
+                <span>VIVEK<span class="brand-dot">.</span></span>
+            </a>
 
             <ul class="nav-links">
                 <li><a href="#home" class="active">Home</a></li>
@@ -30,48 +31,69 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
+            <a href="#contact" class="nav-cta">Let's connect <span aria-hidden="true">↗</span></a>
         </nav>
     </header>
 
 
     <!-- HOME SECTION -->
-    <section id="home" class="home section">
+    <section id="home" class="home">
 
         <div class="home-content">
 
-            <h1 class="name">Vivek Kumbhar</h1>
+            <p class="eyebrow">Hello, I'm</p>
+
+            <h1 class="name">Vivek<br><span>Kumbhar.</span></h1>
 
             <h2 class="designation">.NET Developer</h2>
 
             <p class="welcome-text">
-                Welcome to my Portfolio
+                I build web applications using C#, ASP.NET Core, Web API and SQL Server.
+                I enjoy solving real-world problems and learning new technologies.
             </p>
 
             <div class="home-buttons">
 
                 <a href="#projects" class="btn">
-                    View Projects
+                    Explore my work <span aria-hidden="true">↗</span>
                 </a>
 
                 <a href="Vivek_Kumbhar_Resume.pdf"
                    class="btn btn-outline"
                    target="_blank">
-                    Download Resume
+                    View résumé <span aria-hidden="true">↓</span>
                 </a>
 
             </div>
 
+            <div class="hero-skills" aria-label="Core technologies">
+                <span>C#</span>
+                <span>ASP.NET Core</span>
+                <span>Web API</span>
+                <span>SQL Server</span>
+                <span>Entity Framework</span>
+            </div>
+
         </div>
 
-        <div class="home-image">
+        <div class="portrait-wrap">
 
-            <img src="./vivek.png?v=20261231-new-photo"
-                 alt="Portrait of Vivek Kumbhar, .NET Developer"
-                 class="hero-banner"
-                 width="1312"
-                 height="1199"
-                 decoding="async"
-                 fetchpriority="high">
+            <div class="home-image">
+                <div class="photo-clip">
+                    <img src="./vivek.png?v=20261231-new-photo"
+                         alt="Portrait of Vivek Kumbhar, .NET Developer"
+                         class="hero-banner"
+                         width="1312"
+                         height="1199"
+                         decoding="async"
+                         fetchpriority="high">
+                </div>
+            </div>
+
+            <div class="availability">
+                <span class="availability-dot" aria-hidden="true"></span>
+                Open to opportunities
+            </div>
 
         </div>
 
@@ -81,7 +103,10 @@
     <!-- ABOUT SECTION -->
     <section id="about" class="section">
 
-        <h2 class="section-title">About Me</h2>
+        <div class="section-heading">
+            <p class="eyebrow">A little about me</p>
+            <h2 class="section-title">Building useful things with code</h2>
+        </div>
 
         <div class="about-content">
 
@@ -111,7 +136,10 @@
     <!-- SKILLS SECTION -->
     <section id="skills" class="section skills-section">
 
-        <h2 class="section-title">My Skills</h2>
+        <div class="section-heading">
+            <p class="eyebrow">My toolkit</p>
+            <h2 class="section-title">Skills & technologies</h2>
+        </div>
 
         <div class="skills-container">
 
@@ -133,13 +161,17 @@
     <!-- PROJECTS SECTION -->
     <section id="projects" class="section">
 
-        <h2 class="section-title">My Projects</h2>
+        <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2 class="section-title">Featured projects</h2>
+        </div>
 
         <div class="projects-container">
 
             <!-- PROJECT 1 -->
             <div class="project-card">
 
+                <p class="project-type">01 / WEB APPLICATION</p>
                 <h3>SmartDairy Management System</h3>
 
                 <p>
@@ -155,8 +187,9 @@
 
                 <a href="https://github.com/KumbharVivek/Smart_ERP_Project"
                    target="_blank"
-                   class="btn">
-                    View Project
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View project <span aria-hidden="true">↗</span>
                 </a>
 
             </div>
@@ -165,6 +198,7 @@
             <!-- PROJECT 2 -->
             <div class="project-card">
 
+                <p class="project-type">02 / MANAGEMENT SYSTEM</p>
                 <h3>Employee Management System</h3>
 
                 <p>
@@ -179,8 +213,9 @@
 
                 <a href="https://github.com/KumbharVivek/EmployeeManagementSystem"
                    target="_blank"
-                   class="btn">
-                    View Project
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View project <span aria-hidden="true">↗</span>
                 </a>
 
             </div>
@@ -193,7 +228,10 @@
     <!-- CONTACT SECTION -->
     <section id="contact" class="section contact-section">
 
-        <h2 class="section-title">Contact Me</h2>
+        <div class="section-heading">
+            <p class="eyebrow">Let's talk</p>
+            <h2 class="section-title">Have a project in mind?</h2>
+        </div>
 
 
         <!-- CONTACT DETAILS -->
@@ -280,7 +318,7 @@
     <!-- FOOTER -->
     <footer>
 
-        <p>
+        <p class="footer-copy">
             © <span id="year"></span>
             Vivek Kumbhar. All Rights Reserved.
         </p>
