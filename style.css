@@ -126,17 +126,22 @@ header {
 /* HOME IMAGE */
 
 .home-image {
-    flex: 1;
+    flex: 0 1 480px;
     display: flex;
     justify-content: center;
+    width: min(100%, 480px);
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #061b40;
 }
 
 .hero-banner {
     display: block;
     width: 100%;
-    max-width: 560px;
-    height: auto;
-    object-fit: contain;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.3) translate(-12.5%, 26%);
 }
 
 
@@ -377,10 +382,6 @@ footer {
 
     .home-content .designation {
         font-size: 24px;
-    }
-
-    .hero-banner {
-        max-width: 500px;
     }
 
     .skills-container {
