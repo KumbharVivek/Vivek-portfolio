@@ -131,12 +131,12 @@ header {
     justify-content: center;
 }
 
-.profile-photo {
-    width: 300px;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 5px solid #0077cc;
+.hero-banner {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    object-fit: contain;
 }
 
 
@@ -379,9 +379,8 @@ footer {
         font-size: 24px;
     }
 
-    .profile-photo {
-        width: 220px;
-        height: 220px;
+    .hero-banner {
+        max-width: 500px;
     }
 
     .skills-container {
